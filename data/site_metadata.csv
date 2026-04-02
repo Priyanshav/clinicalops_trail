@@ -1,0 +1,6 @@
+SiteID,SiteName,City,Region,PI_Name,Site_Manager_Email,OpeningDate,CloseDate,Site_TargetEnrollment
+SITE001,AIIMS Delhi,Delhi,North India,Dr. Sharma,sharma@aiims.in,2024-01-10,,30
+SITE002,KEM Hospital Mumbai,Mumbai,West India,Dr. Patil,patil@kem.in,2024-01-10,,25
+SITE003,Apollo Chennai,Chennai,South India,Dr. Rajan,rajan@apollo.in,2024-01-10,,20
+SITE004,PGIMER Chandigarh,Chandigarh,North India,Dr. Mehta,mehta@pgimer.in,2024-01-10,,15
+SITE005,Manipal Bengaluru,Bengaluru,South India,Dr. Nair,nair@manipal.in,2024-01-10,,22

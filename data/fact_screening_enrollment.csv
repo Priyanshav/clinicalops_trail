@@ -1,0 +1,201 @@
+PatientPK,SiteID,SiteName,City,ScreeningDate,ScreenResult,ReasonForFailure
+PAT0047,SITE002,KEM Hospital Mumbai,Mumbai,2024-01-20,Passed,
+PAT0039,SITE001,AIIMS Delhi,Delhi,2024-07-09,Passed,
+PAT0071,SITE001,AIIMS Delhi,Delhi,2024-05-03,Passed,
+PAT0021,SITE001,AIIMS Delhi,Delhi,2024-02-20,Passed,
+PAT0135,SITE005,Manipal Bengaluru,Bengaluru,2024-05-20,Passed,
+PAT0071,SITE002,KEM Hospital Mumbai,Mumbai,2024-07-31,Failed,Prior medication
+PAT0035,SITE004,PGIMER Chandigarh,Chandigarh,2024-07-23,Passed,
+PAT0141,SITE001,AIIMS Delhi,Delhi,2024-02-06,Passed,
+PAT0088,SITE002,KEM Hospital Mumbai,Mumbai,2024-04-03,Failed,Exclusion criterion
+PAT0128,SITE004,PGIMER Chandigarh,Chandigarh,2024-07-22,Failed,Lab values
+PAT0057,SITE003,Apollo Chennai,Chennai,2024-03-29,Passed,
+PAT0029,SITE003,Apollo Chennai,Chennai,2024-07-26,Passed,
+PAT0037,SITE005,Manipal Bengaluru,Bengaluru,2024-04-04,Passed,
+PAT0102,SITE003,Apollo Chennai,Chennai,2024-05-29,Failed,Lab values
+PAT0061,SITE004,PGIMER Chandigarh,Chandigarh,2024-02-09,Passed,
+PAT0070,SITE001,AIIMS Delhi,Delhi,2024-04-30,Passed,
+PAT0019,SITE005,Manipal Bengaluru,Bengaluru,2024-03-22,Passed,
+PAT0061,SITE001,AIIMS Delhi,Delhi,2024-04-15,Failed,Exclusion criterion
+PAT0115,SITE001,AIIMS Delhi,Delhi,2024-01-20,Passed,
+PAT0077,SITE001,AIIMS Delhi,Delhi,2024-04-24,Passed,
+PAT0031,SITE003,Apollo Chennai,Chennai,2024-06-07,Passed,
+PAT0053,SITE001,AIIMS Delhi,Delhi,2024-06-07,Failed,Lab values
+PAT0133,SITE001,AIIMS Delhi,Delhi,2024-01-18,Passed,
+PAT0118,SITE002,KEM Hospital Mumbai,Mumbai,2024-04-12,Passed,
+PAT0014,SITE003,Apollo Chennai,Chennai,2024-03-10,Passed,
+PAT0144,SITE005,Manipal Bengaluru,Bengaluru,2024-01-30,Passed,
+PAT0008,SITE001,AIIMS Delhi,Delhi,2024-04-11,Passed,
+PAT0066,SITE002,KEM Hospital Mumbai,Mumbai,2024-04-02,Passed,
+PAT0150,SITE005,Manipal Bengaluru,Bengaluru,2024-02-29,Passed,
+PAT0133,SITE002,KEM Hospital Mumbai,Mumbai,2024-03-31,Passed,
+PAT0067,SITE004,PGIMER Chandigarh,Chandigarh,2024-05-08,Passed,
+PAT0048,SITE004,PGIMER Chandigarh,Chandigarh,2024-07-23,Failed,Consent withdrawn
+PAT0145,SITE001,AIIMS Delhi,Delhi,2024-02-23,Failed,Exclusion criterion
+PAT0121,SITE003,Apollo Chennai,Chennai,2024-03-28,Failed,Age out of range
+PAT0043,SITE004,PGIMER Chandigarh,Chandigarh,2024-05-12,Failed,Age out of range
+PAT0134,SITE004,PGIMER Chandigarh,Chandigarh,2024-03-19,Passed,
+PAT0088,SITE001,AIIMS Delhi,Delhi,2024-06-15,Failed,Lab values
+PAT0102,SITE002,KEM Hospital Mumbai,Mumbai,2024-07-30,Passed,
+PAT0060,SITE002,KEM Hospital Mumbai,Mumbai,2024-02-29,Passed,
+PAT0011,SITE001,AIIMS Delhi,Delhi,2024-01-26,Failed,Prior medication
+PAT0036,SITE003,Apollo Chennai,Chennai,2024-03-06,Passed,
+PAT0058,SITE002,KEM Hospital Mumbai,Mumbai,2024-07-16,Failed,Exclusion criterion
+PAT0010,SITE005,Manipal Bengaluru,Bengaluru,2024-07-20,Passed,
+PAT0043,SITE003,Apollo Chennai,Chennai,2024-06-21,Passed,
+PAT0015,SITE003,Apollo Chennai,Chennai,2024-05-02,Passed,
+PAT0047,SITE005,Manipal Bengaluru,Bengaluru,2024-03-11,Failed,Prior medication
+PAT0082,SITE002,KEM Hospital Mumbai,Mumbai,2024-05-09,Passed,
+PAT0084,SITE002,KEM Hospital Mumbai,Mumbai,2024-02-26,Passed,
+PAT0042,SITE001,AIIMS Delhi,Delhi,2024-05-26,Passed,
+PAT0001,SITE001,AIIMS Delhi,Delhi,2024-05-23,Passed,
+PAT0149,SITE002,KEM Hospital Mumbai,Mumbai,2024-04-11,Failed,Consent withdrawn
+PAT0082,SITE002,KEM Hospital Mumbai,Mumbai,2024-05-22,Failed,Exclusion criterion
+PAT0024,SITE003,Apollo Chennai,Chennai,2024-07-20,Failed,Lab values
+PAT0026,SITE003,Apollo Chennai,Chennai,2024-07-26,Passed,
+PAT0075,SITE002,KEM Hospital Mumbai,Mumbai,2024-07-11,Passed,
+PAT0081,SITE001,AIIMS Delhi,Delhi,2024-07-18,Passed,
+PAT0029,SITE002,KEM Hospital Mumbai,Mumbai,2024-07-03,Passed,
+PAT0142,SITE001,AIIMS Delhi,Delhi,2024-07-07,Failed,Prior medication
+PAT0026,SITE004,PGIMER Chandigarh,Chandigarh,2024-05-08,Passed,
+PAT0106,SITE002,KEM Hospital Mumbai,Mumbai,2024-05-23,Passed,
+PAT0052,SITE002,KEM Hospital Mumbai,Mumbai,2024-04-14,Passed,
+PAT0049,SITE002,KEM Hospital Mumbai,Mumbai,2024-05-22,Passed,
+PAT0100,SITE005,Manipal Bengaluru,Bengaluru,2024-05-17,Passed,
+PAT0105,SITE005,Manipal Bengaluru,Bengaluru,2024-06-12,Passed,
+PAT0134,SITE001,AIIMS Delhi,Delhi,2024-03-02,Passed,
+PAT0016,SITE002,KEM Hospital Mumbai,Mumbai,2024-05-22,Passed,
+PAT0125,SITE005,Manipal Bengaluru,Bengaluru,2024-04-04,Failed,Prior medication
+PAT0125,SITE004,PGIMER Chandigarh,Chandigarh,2024-06-23,Passed,
+PAT0082,SITE004,PGIMER Chandigarh,Chandigarh,2024-04-30,Passed,
+PAT0132,SITE005,Manipal Bengaluru,Bengaluru,2024-02-20,Passed,
+PAT0146,SITE003,Apollo Chennai,Chennai,2024-04-11,Failed,Prior medication
+PAT0028,SITE001,AIIMS Delhi,Delhi,2024-02-18,Failed,Exclusion criterion
+PAT0042,SITE004,PGIMER Chandigarh,Chandigarh,2024-04-08,Failed,Exclusion criterion
+PAT0069,SITE001,AIIMS Delhi,Delhi,2024-04-28,Failed,Prior medication
+PAT0071,SITE003,Apollo Chennai,Chennai,2024-03-10,Passed,
+PAT0105,SITE001,AIIMS Delhi,Delhi,2024-05-27,Passed,
+PAT0060,SITE003,Apollo Chennai,Chennai,2024-05-18,Failed,Exclusion criterion
+PAT0037,SITE003,Apollo Chennai,Chennai,2024-02-14,Passed,
+PAT0014,SITE005,Manipal Bengaluru,Bengaluru,2024-06-26,Passed,
+PAT0036,SITE001,AIIMS Delhi,Delhi,2024-03-02,Failed,Lab values
+PAT0051,SITE005,Manipal Bengaluru,Bengaluru,2024-04-27,Passed,
+PAT0127,SITE001,AIIMS Delhi,Delhi,2024-04-05,Passed,
+PAT0001,SITE003,Apollo Chennai,Chennai,2024-02-22,Passed,
+PAT0061,SITE003,Apollo Chennai,Chennai,2024-06-10,Passed,
+PAT0124,SITE005,Manipal Bengaluru,Bengaluru,2024-05-03,Failed,Exclusion criterion
+PAT0084,SITE003,Apollo Chennai,Chennai,2024-03-19,Failed,Lab values
+PAT0028,SITE002,KEM Hospital Mumbai,Mumbai,2024-02-06,Passed,
+PAT0113,SITE002,KEM Hospital Mumbai,Mumbai,2024-04-21,Passed,
+PAT0042,SITE001,AIIMS Delhi,Delhi,2024-04-22,Passed,
+PAT0081,SITE002,KEM Hospital Mumbai,Mumbai,2024-01-24,Failed,Lab values
+PAT0030,SITE003,Apollo Chennai,Chennai,2024-06-07,Passed,
+PAT0130,SITE003,Apollo Chennai,Chennai,2024-02-20,Failed,Exclusion criterion
+PAT0025,SITE001,AIIMS Delhi,Delhi,2024-05-24,Failed,Exclusion criterion
+PAT0034,SITE004,PGIMER Chandigarh,Chandigarh,2024-02-26,Failed,Prior medication
+PAT0130,SITE005,Manipal Bengaluru,Bengaluru,2024-04-17,Passed,
+PAT0001,SITE001,AIIMS Delhi,Delhi,2024-03-26,Passed,
+PAT0053,SITE005,Manipal Bengaluru,Bengaluru,2024-07-04,Passed,
+PAT0114,SITE005,Manipal Bengaluru,Bengaluru,2024-06-09,Failed,Age out of range
+PAT0148,SITE003,Apollo Chennai,Chennai,2024-02-04,Passed,
+PAT0098,SITE003,Apollo Chennai,Chennai,2024-06-16,Passed,
+PAT0042,SITE002,KEM Hospital Mumbai,Mumbai,2024-03-22,Passed,
+PAT0090,SITE002,KEM Hospital Mumbai,Mumbai,2024-05-04,Passed,
+PAT0070,SITE005,Manipal Bengaluru,Bengaluru,2024-03-17,Failed,Lab values
+PAT0104,SITE003,Apollo Chennai,Chennai,2024-03-29,Passed,
+PAT0022,SITE003,Apollo Chennai,Chennai,2024-04-12,Passed,
+PAT0023,SITE005,Manipal Bengaluru,Bengaluru,2024-03-01,Passed,
+PAT0144,SITE002,KEM Hospital Mumbai,Mumbai,2024-03-27,Passed,
+PAT0031,SITE005,Manipal Bengaluru,Bengaluru,2024-04-08,Passed,
+PAT0059,SITE002,KEM Hospital Mumbai,Mumbai,2024-02-24,Passed,
+PAT0122,SITE002,KEM Hospital Mumbai,Mumbai,2024-06-18,Passed,
+PAT0074,SITE001,AIIMS Delhi,Delhi,2024-07-15,Passed,
+PAT0075,SITE002,KEM Hospital Mumbai,Mumbai,2024-01-28,Failed,Consent withdrawn
+PAT0075,SITE002,KEM Hospital Mumbai,Mumbai,2024-07-01,Passed,
+PAT0014,SITE005,Manipal Bengaluru,Bengaluru,2024-06-24,Failed,Exclusion criterion
+PAT0128,SITE005,Manipal Bengaluru,Bengaluru,2024-06-20,Failed,Exclusion criterion
+PAT0136,SITE001,AIIMS Delhi,Delhi,2024-01-17,Passed,
+PAT0145,SITE001,AIIMS Delhi,Delhi,2024-06-04,Passed,
+PAT0149,SITE004,PGIMER Chandigarh,Chandigarh,2024-06-27,Passed,
+PAT0053,SITE001,AIIMS Delhi,Delhi,2024-07-07,Failed,Age out of range
+PAT0102,SITE004,PGIMER Chandigarh,Chandigarh,2024-03-01,Passed,
+PAT0091,SITE004,PGIMER Chandigarh,Chandigarh,2024-07-12,Failed,Consent withdrawn
+PAT0125,SITE005,Manipal Bengaluru,Bengaluru,2024-03-27,Passed,
+PAT0048,SITE002,KEM Hospital Mumbai,Mumbai,2024-06-16,Passed,
+PAT0058,SITE002,KEM Hospital Mumbai,Mumbai,2024-02-02,Passed,
+PAT0077,SITE001,AIIMS Delhi,Delhi,2024-07-18,Passed,
+PAT0126,SITE003,Apollo Chennai,Chennai,2024-03-12,Passed,
+PAT0112,SITE003,Apollo Chennai,Chennai,2024-04-07,Passed,
+PAT0141,SITE001,AIIMS Delhi,Delhi,2024-07-22,Passed,
+PAT0043,SITE005,Manipal Bengaluru,Bengaluru,2024-01-22,Passed,
+PAT0084,SITE001,AIIMS Delhi,Delhi,2024-01-30,Passed,
+PAT0063,SITE003,Apollo Chennai,Chennai,2024-07-22,Passed,
+PAT0033,SITE005,Manipal Bengaluru,Bengaluru,2024-02-13,Passed,
+PAT0092,SITE005,Manipal Bengaluru,Bengaluru,2024-02-06,Passed,
+PAT0062,SITE004,PGIMER Chandigarh,Chandigarh,2024-07-31,Passed,
+PAT0064,SITE001,AIIMS Delhi,Delhi,2024-07-06,Passed,
+PAT0075,SITE002,KEM Hospital Mumbai,Mumbai,2024-06-19,Passed,
+PAT0088,SITE003,Apollo Chennai,Chennai,2024-03-11,Failed,Age out of range
+PAT0072,SITE001,AIIMS Delhi,Delhi,2024-02-08,Passed,
+PAT0087,SITE004,PGIMER Chandigarh,Chandigarh,2024-05-26,Failed,Lab values
+PAT0116,SITE002,KEM Hospital Mumbai,Mumbai,2024-03-15,Passed,
+PAT0102,SITE001,AIIMS Delhi,Delhi,2024-03-08,Passed,
+PAT0105,SITE005,Manipal Bengaluru,Bengaluru,2024-04-05,Passed,
+PAT0111,SITE005,Manipal Bengaluru,Bengaluru,2024-03-19,Passed,
+PAT0113,SITE001,AIIMS Delhi,Delhi,2024-05-26,Passed,
+PAT0093,SITE004,PGIMER Chandigarh,Chandigarh,2024-01-29,Passed,
+PAT0076,SITE002,KEM Hospital Mumbai,Mumbai,2024-06-20,Passed,
+PAT0122,SITE001,AIIMS Delhi,Delhi,2024-02-24,Passed,
+PAT0023,SITE001,AIIMS Delhi,Delhi,2024-06-06,Passed,
+PAT0051,SITE001,AIIMS Delhi,Delhi,2024-03-18,Passed,
+PAT0146,SITE003,Apollo Chennai,Chennai,2024-07-23,Passed,
+PAT0055,SITE004,PGIMER Chandigarh,Chandigarh,2024-05-02,Passed,
+PAT0128,SITE001,AIIMS Delhi,Delhi,2024-04-28,Failed,Prior medication
+PAT0109,SITE001,AIIMS Delhi,Delhi,2024-05-01,Passed,
+PAT0094,SITE004,PGIMER Chandigarh,Chandigarh,2024-03-17,Failed,Consent withdrawn
+PAT0011,SITE001,AIIMS Delhi,Delhi,2024-03-18,Passed,
+PAT0089,SITE001,AIIMS Delhi,Delhi,2024-04-22,Failed,Consent withdrawn
+PAT0025,SITE004,PGIMER Chandigarh,Chandigarh,2024-07-19,Failed,Lab values
+PAT0023,SITE002,KEM Hospital Mumbai,Mumbai,2024-01-23,Failed,Prior medication
+PAT0001,SITE005,Manipal Bengaluru,Bengaluru,2024-04-13,Passed,
+PAT0090,SITE005,Manipal Bengaluru,Bengaluru,2024-07-07,Failed,Consent withdrawn
+PAT0111,SITE002,KEM Hospital Mumbai,Mumbai,2024-07-15,Passed,
+PAT0130,SITE002,KEM Hospital Mumbai,Mumbai,2024-02-10,Passed,
+PAT0072,SITE005,Manipal Bengaluru,Bengaluru,2024-02-06,Passed,
+PAT0106,SITE003,Apollo Chennai,Chennai,2024-04-16,Passed,
+PAT0113,SITE001,AIIMS Delhi,Delhi,2024-04-13,Passed,
+PAT0116,SITE003,Apollo Chennai,Chennai,2024-01-27,Passed,
+PAT0088,SITE002,KEM Hospital Mumbai,Mumbai,2024-01-25,Passed,
+PAT0041,SITE003,Apollo Chennai,Chennai,2024-06-17,Passed,
+PAT0028,SITE001,AIIMS Delhi,Delhi,2024-03-19,Failed,Exclusion criterion
+PAT0038,SITE001,AIIMS Delhi,Delhi,2024-03-24,Passed,
+PAT0119,SITE001,AIIMS Delhi,Delhi,2024-03-28,Passed,
+PAT0135,SITE001,AIIMS Delhi,Delhi,2024-03-12,Passed,
+PAT0039,SITE003,Apollo Chennai,Chennai,2024-06-18,Passed,
+PAT0043,SITE003,Apollo Chennai,Chennai,2024-03-06,Failed,Lab values
+PAT0137,SITE005,Manipal Bengaluru,Bengaluru,2024-04-29,Failed,Lab values
+PAT0061,SITE003,Apollo Chennai,Chennai,2024-06-30,Failed,Consent withdrawn
+PAT0016,SITE004,PGIMER Chandigarh,Chandigarh,2024-02-05,Passed,
+PAT0107,SITE001,AIIMS Delhi,Delhi,2024-03-25,Passed,
+PAT0030,SITE005,Manipal Bengaluru,Bengaluru,2024-04-26,Passed,
+PAT0057,SITE004,PGIMER Chandigarh,Chandigarh,2024-05-02,Passed,
+PAT0013,SITE003,Apollo Chennai,Chennai,2024-07-18,Passed,
+PAT0064,SITE005,Manipal Bengaluru,Bengaluru,2024-04-18,Passed,
+PAT0015,SITE001,AIIMS Delhi,Delhi,2024-05-13,Failed,Lab values
+PAT0083,SITE001,AIIMS Delhi,Delhi,2024-06-18,Passed,
+PAT0079,SITE005,Manipal Bengaluru,Bengaluru,2024-04-01,Failed,Age out of range
+PAT0073,SITE002,KEM Hospital Mumbai,Mumbai,2024-04-24,Passed,
+PAT0092,SITE003,Apollo Chennai,Chennai,2024-05-18,Passed,
+PAT0123,SITE003,Apollo Chennai,Chennai,2024-03-07,Passed,
+PAT0092,SITE004,PGIMER Chandigarh,Chandigarh,2024-07-18,Passed,
+PAT0076,SITE001,AIIMS Delhi,Delhi,2024-03-05,Passed,
+PAT0024,SITE002,KEM Hospital Mumbai,Mumbai,2024-02-09,Failed,Lab values
+PAT0100,SITE005,Manipal Bengaluru,Bengaluru,2024-06-19,Failed,Exclusion criterion
+PAT0123,SITE005,Manipal Bengaluru,Bengaluru,2024-04-16,Passed,
+PAT0067,SITE002,KEM Hospital Mumbai,Mumbai,2024-05-04,Passed,
+PAT0026,SITE001,AIIMS Delhi,Delhi,2024-08-01,Passed,
+PAT0001,SITE003,Apollo Chennai,Chennai,2024-07-21,Passed,
+PAT0041,SITE004,PGIMER Chandigarh,Chandigarh,2024-06-27,Failed,Age out of range
+PAT0083,SITE002,KEM Hospital Mumbai,Mumbai,2024-03-10,Passed,
+PAT0102,SITE003,Apollo Chennai,Chennai,2024-04-01,Failed,Exclusion criterion
+PAT0119,SITE005,Manipal Bengaluru,Bengaluru,2024-07-31,Passed,
