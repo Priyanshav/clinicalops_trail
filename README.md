@@ -79,17 +79,43 @@ The project demonstrates how AI and analytics can improve operational efficiency
 ```
 clinicalops_trail/
 │
-├── app.py
+├── app.py                      # Application entrypoint & page router
 ├── requirements.txt
 ├── README.md
 │
-├── data/
-│   ├── dim_patient.csv
-│   ├── fact_visits.csv
-│   ├── fact_screening_enrollment.csv
-│   └── fact_data_quality.csv
+├── .streamlit/
+│   └── config.toml             # Clinical light theme configuration
 │
-└── assets/
+├── src/
+│   ├── config.py               # Site metadata, theme colors, constants & ML features
+│   ├── state.py                # Session state initialization
+│   ├── data/
+│   │   ├── models.py           # Typed dataset containers
+│   │   ├── loader.py           # CSV loading & upload parsing
+│   │   ├── generator.py        # Synthetic fallback data generator
+│   │   └── filters.py          # Sidebar filter application
+│   ├── ml/
+│   │   ├── features.py         # Patient-level feature engineering
+│   │   └── model.py            # Random Forest training, scoring & what-if prediction
+│   ├── ui/
+│   │   ├── styles.py           # Custom CSS styling
+│   │   ├── charts.py           # Plotly layout helpers
+│   │   ├── components.py       # Shared UI widgets
+│   │   └── sidebar.py          # Navigation & global filters
+│   └── pages/
+│       ├── enrollment.py       # Enrollment Overview
+│       ├── funnel.py           # Recruitment Funnel
+│       ├── leaderboard.py      # Site Leaderboard
+│       ├── patient_risk.py     # Patient Risk & Adherence
+│       ├── patient_explorer.py # Patient Explorer
+│       ├── ml_studio.py        # ML Model Studio
+│       └── data_manager.py     # Data Manager
+│
+└── data/
+    ├── dim_patient.csv
+    ├── fact_visits.csv
+    ├── fact_screening_enrollment.csv
+    └── fact_data_quality.csv
 ```
 
 ---
