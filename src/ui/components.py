@@ -55,17 +55,17 @@ def render_flag_toggle_button(
     *,
     flag_label: str = "🚨 Flag",
     unflag_label: str = "✅ Remove flag",
-    key_prefix: str = "",
+    key_prefix: str = "risk_",
 ) -> None:
     """Render a button that toggles manual clinical flagging for a patient."""
     is_flagged = patient_id in st.session_state.flagged
     if is_flagged:
-        key = f"{key_prefix}uf_{patient_id}" if key_prefix else None
+        key = f"{key_prefix}uf_{patient_id}"
         if st.button(unflag_label, key=key):
             st.session_state.flagged.discard(patient_id)
             st.rerun()
     else:
-        key = f"{key_prefix}fl_{patient_id}" if key_prefix else None
+        key = f"{key_prefix}fl_{patient_id}"
         if st.button(flag_label, key=key, type="primary"):
             st.session_state.flagged.add(patient_id)
             st.rerun()

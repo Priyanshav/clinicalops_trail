@@ -93,20 +93,28 @@ header[data-testid="stHeader"] {
 }
 
 /* Sidebar multiselect styling */
-[data-testid="stSidebar"] [data-baseweb="select"] > div {
-    background-color: #1e293b;
-    border-color: #334155;
-    border-radius: 8px;
+[data-testid="stSidebar"] [data-baseweb="select"] > div,
+[data-testid="stSidebar"] [data-baseweb="select"] > div > div {
+    background-color: #1e293b !important;
+    border-color: #334155 !important;
+    border-radius: 8px !important;
+    color: #e2e8f0 !important;
+}
+
+[data-testid="stSidebar"] [data-baseweb="select"] input,
+[data-testid="stSidebar"] [data-baseweb="select"] svg {
+    color: #cbd5e1 !important;
+    fill: #94a3b8 !important;
 }
 
 [data-testid="stSidebar"] [data-baseweb="tag"] {
-    background-color: rgba(37, 99, 235, 0.25);
-    border: 1px solid rgba(96, 165, 250, 0.35);
-    border-radius: 6px;
+    background-color: rgba(37, 99, 235, 0.28) !important;
+    border: 1px solid rgba(96, 165, 250, 0.4) !important;
+    border-radius: 6px !important;
 }
 
 [data-testid="stSidebar"] [data-baseweb="tag"] span {
-    color: #e2e8f0 !important;
+    color: #f1f5f9 !important;
 }
 
 /* ── Hero Page Banner ───────────────────────────────────────────── */
